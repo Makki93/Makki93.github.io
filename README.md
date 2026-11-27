@@ -37,9 +37,10 @@ Do not turn preparation status into an App Store release or add unapproved beta 
 - `assets/gallerytidy.png`: unchanged shared GalleryTidy iOS/macOS app icon.
 - `assets/waitasec.svg`: WaitASec pause-and-wave icon (variant A), selected by the owner on 2026-10-02. The square source is maintained in the private app repository at `docs/brand/appicon-pause-wave.svg`.
 - `assets/brand.svg`: simple vector monogram created for this website.
-- `zwinkerbox/assets/`: native ZwinkerBox icon, the retained GaudiKistn operator wordmark, locally bundled
-  DM Sans and Cormorant Garamond with licenses, and a clearly labelled generated
-  example motif. The motif is not a customer photo or evidence of working app UI.
+- `zwinkerbox/assets/`: native ZwinkerBox icon, locally bundled DM Sans and
+  Cormorant Garamond with licenses, and native iPad screenshots from a demo
+  event with AI-generated sample photos. Earlier assets are kept for cached
+  pages.
 
 These app marks identify the owner's apps; they are not stock imagery or permission
 to reuse the application assets in third-party products.
