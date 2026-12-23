@@ -35,7 +35,7 @@ Do not turn preparation status into an App Store release or add unapproved beta 
 - `assets/pawference.png`: unchanged icon from the Pawference app/site; its
   provenance is documented in the app repository's `docs/APP_ICON.md`.
 - `assets/gallerytidy.png`: unchanged shared GalleryTidy iOS/macOS app icon.
-- `assets/waitasec.svg`: WaitASec pause-and-wave icon (variant A), selected by the owner on 2026-10-02. The square source is maintained in the private app repository at `docs/brand/appicon-pause-wave.svg`.
+- `assets/waitasec.svg`: WaitASec pause-and-wave icon (variant A), selected by the owner on 2026-10-02 and recolored green on 2026-12-23. The square source is maintained in the private app repository at `docs/brand/appicon-pause-wave.svg`.
 - `assets/brand.svg`: simple vector monogram created for this website.
 - `zwinkerbox/assets/`: native ZwinkerBox icon, locally bundled DM Sans and
   Cormorant Garamond with licenses, and native iPad screenshots from a demo
