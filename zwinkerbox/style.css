@@ -11,6 +11,6 @@
 .app-screenshot a{display:block;border-radius:16px;cursor:zoom-in}
 .app-screenshot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:inherit;box-shadow:0 10px 28px #382b2212}
 .app-screenshot figcaption{margin-top:12px;font-weight:650}
-.hero-photo figcaption{font-size:.875rem;font-weight:400;color:var(--muted)}
+.screenshot-note{margin:16px 0 0;font-size:.875rem;color:var(--muted)}
 .app-screenshots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 @media(max-width:800px){.app-screenshots{grid-template-columns:1fr}}
