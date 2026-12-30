@@ -14,3 +14,6 @@
 .screenshot-note{margin:16px 0 0;font-size:.875rem;color:var(--muted)}
 .app-screenshots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 @media(max-width:800px){.app-screenshots{grid-template-columns:1fr}}
+.document.demo{max-width:680px;text-align:center;padding-top:clamp(12px,4vh,44px)}
+.document.demo img{display:block;width:100%;height:auto;max-height:48svh;object-fit:contain;border-radius:16px}
+.document.demo h1{font-size:clamp(2rem,7vw,3.8rem);overflow-wrap:anywhere}
